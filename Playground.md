@@ -1,0 +1,10 @@
+[bignerdranch/Deferred#160](https://github.com/bignerdranch/Deferred/issues/160) tracks us shipping a documentation playground alongside the project. For now, though, a manually-updated version lives here.
+
+## 2016/12/15 update
+
+[Download](https://bucket.waldowski.me/BNRDeferred-cqL8NzamdK)
+
+- Swift 3.0.x / Deferred 3.0.0-rc.1
+- Integrates project sources directly instead of modified versions
+- Full walkthroughs of `Deferred` basics and `upon`.
+- Partial walkthroughs of `map` and `andThen`
