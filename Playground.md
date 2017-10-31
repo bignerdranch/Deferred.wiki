@@ -1,6 +1,6 @@
 [bignerdranch/Deferred#160](https://github.com/bignerdranch/Deferred/issues/160) tracks us shipping a documentation playground alongside the project. For now, though, a manually-updated version lives here.
 
-## 2017/10/31 (:pumpkin:) update
+## 2017/10/31 (:jack_o_lantern:) update
 
 [Download](https://bucket.waldowski.me/BNRDeferred-VFzT4FKy7D)
 
