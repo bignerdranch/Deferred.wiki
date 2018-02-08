@@ -4,9 +4,9 @@ Deferred release management and CI is mostly handled by [Fastlane](https://fastl
 
 1. Releases generally happen off `master`. Prerelease versions can happen off a prerelease branch, but not a feature branch.
 1. Bump the version number:
-  - For a prerelease: `fastlane bump_version pre:beta.4`
+  - For a prerelease: `bundle exec fastlane bump_version pre:beta.4`
      * Prerelease tags are `tag.n` according to [semver](http://semver.org), such as `rc.1` or `beta.8`
-  - For a release: `fastlane bump_version bump:minor`
+  - For a release: `bundle exec fastlane bump_version bump:minor`
   - These may be combined. Bumps of `major`, `minor`, and `patch` are supported.
 1. Commit and [pull request](https://github.com/bignerdranch/Deferred/compare) that change onto the target branch.
 1. One merged, create a new [GitHub Release](https://github.com/bignerdranch/Deferred/releases/new) pointing to that branch.
