@@ -11,7 +11,7 @@ Deferred release management and CI is mostly handled by [Fastlane](https://fastl
 1. Commit and [pull request](https://github.com/bignerdranch/Deferred/compare) that change onto the target branch.
 1. One merged, create a new [GitHub Release](https://github.com/bignerdranch/Deferred/releases/new) pointing to the tip of the target branch.
    - Tag names should be the semantic version name output by `bump_version`, such as `3.0.0` or `2.7.1-beta.1`. Note there is no prefixing `v`.
-   - Give a descriptive version title, such as "v3.0 Release Candidate 1: Wiki Wiki"
+   - Give a descriptive version title, such as "v4.0 Beta 2: You're A Smart Developer"
    - Provide useful release notes citing the issue and PR numbers where necessary.
    - Make sure a prerelease version is marked as such.
 1. `git pull` locally.
