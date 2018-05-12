@@ -1,1 +1,1 @@
-© 2014-2016 under [MIT](//github.com/bignerdranch/Deferred/blob/master/LICENSE.txt). Brought to you by your friends at [Big Nerd Ranch](https://www.bignerdranch.com/).
+© 2014-2018 under [MIT](//github.com/bignerdranch/Deferred/blob/master/LICENSE.txt). Brought to you by your friends at [Big Nerd Ranch](https://www.bignerdranch.com/).
