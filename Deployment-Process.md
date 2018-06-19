@@ -1,4 +1,4 @@
-Deferred release management and CI is mostly handled by [Fastlane](https://fastlane.tools). See our [README](https://github.com/bignerdranch/Deferred/blob/master/fastlane/README.md) for a current list of commands.
+Deferred release management and CI is mostly handled by [Fastlane](https://fastlane.tools). See our [README](https://github.com/bignerdranch/Deferred/blob/master/.fastlane/README.md) for a current list of commands.
 
 ### Release Strategy
 
