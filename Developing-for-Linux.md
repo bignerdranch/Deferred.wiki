@@ -1,10 +1,12 @@
-Deferred has high-level, cross-platform support building using Swift Package Manager and deploying Linux.
+Deferred has high-level cross-platform support using Swift Package Manager.
 
-[Docker for Mac](https://docs.docker.com/docker-for-mac/) and the [swiftdocker/docker-swift](https://github.com/swiftdocker/docker-swift) image provide great support for building Deferred for Linux from a macOS host.
+[Docker for Mac](https://docs.docker.com/docker-for-mac/) and the [official Swift images for docker](https://hub.docker.com/_/swift/) image make it simple to build Deferred for Linux from a macOS host.
 
-While a Linux image allows development from within the VM, a streamlined approach is to develop like you would normally and run one-time images for executing the tests:
+The most streamlined approach is to develop in the host like you normally would and execute the tests in a transient VM:
 
 ```sh
-cd Projects/Deferred
-docker run --rm -v ${PWD}:/swift -w /swift "swiftdocker/swift:latest" swift test
+cd Developer/Deferred
+docker run --rm -v ${PWD}:/swift -w /swift "swift:4.0.3" swift test
+docker run --rm -v ${PWD}:/swift -w /swift "swift:4.1" swift test
+docker run --rm -v ${PWD}:/swift -w /swift "swift:latest" swift test
 ```
