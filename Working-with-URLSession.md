@@ -1,6 +1,6 @@
-There are many considerations for the networking stack in your application. Given the breadth of these considerations, we didn't want a one-size-fits-all route for doing networking with Deferred. For instance, using `URLSessionDelegate` disables the convenience callback methods like `URLSession.dataTask(with:completionHandler:)` that would be most conveniently used by a solution built-in to Deferred.
+There are many considerations for the networking stack in your application. Given the breadth of these considerations, we didn't want a one-size-fits-all route for doing networking with Deferred. For instance, using `URLSessionDelegate` disables the convenience callback methods like `URLSession.dataTask(with:completionHandler:)` that would typically be used by a solution built-in to Deferred.
 
-That said, the `Task` module to Deferred provides a great opportunity for tying together the two parts.
+With that caveat, the `Task` module to Deferred provides a great way to tie it all together.
 
 ## Wrapping Completion Handlers
 
@@ -19,7 +19,7 @@ extension URLSession {
     /// - parameter configure: An optional callback for setting properties on
     ///   the URL task.
     func beginDataTask(with request: URLRequest) -> Task<(Data, URLResponse)> {
-        let deferred = Deferred< Task<(Data, URLResponse)>.Result>()
+        let deferred = Deferred<Task<(Data, URLResponse)>.Result>()
         let task = dataTask(with: request) { (data, response, error) in
             if let error = error {
                 deferred.fail(with: error)
@@ -36,14 +36,12 @@ extension URLSession {
 }
 ```
 
-### Alternatives Considered: `URLSessionDelegate`
+## Working with `URLSessionDelegate`
 
-A vital lesson for maintaining a class that implements `URLSessionDelegate` is that `URLSession` instances are self-contained. The [`taskIdentifier`](https://developer.apple.com/reference/foundation/nsurlsessiontask/1411231-taskidentifier) property is unique for tasks in a session, and thus are useful for tracking constituent tasks.
-
-A full-blown solution would be integrated into a network manager class that conforms to `URLSessionDelegate`. Consider the pseudocode below.
+When maintaining your own session client, it is vital to learn that `URLSession` instances are self-contained, and all tasks within a session are unique by their [`taskIdentifier`](https://developer.apple.com/documentation/foundation/urlsessiontask/1411231-taskidentifier). This is useful for tracking constituent tasks. Consider the pseudocode below:
 
 ```swift
-final class MyURLClient: NSObject, URLSessionTaskDelegate {
+final class URLClient: NSObject, URLSessionTaskDelegate {
 
     private final class TaskState: NSObject {
         ...
