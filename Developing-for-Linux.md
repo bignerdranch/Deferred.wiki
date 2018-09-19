@@ -6,7 +6,6 @@ The most streamlined approach is to develop in the host like you normally would 
 
 ```sh
 cd Developer/Deferred
-docker run --rm -v ${PWD}:/swift -w /swift "swift:4.1" swift test
 docker run --rm -v ${PWD}:/swift -w /swift "swift:4.2" swift test
 docker run --rm -v ${PWD}:/swift -w /swift "swift:latest" swift test
 ```
