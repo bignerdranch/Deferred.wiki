@@ -8,7 +8,7 @@
 
 ## 2017/10/31 (:jack_o_lantern:) update
 
-[Download](https://bucket.waldowski.me/BNRDeferred-VFzT4FKy7D)
+[Download](https://github.com/bignerdranch/Deferred/releases/download/3.2.0/BNRDeferred.playground.zip)
 
 - Swift 4.x.x / Deferred 3.2.0
 
