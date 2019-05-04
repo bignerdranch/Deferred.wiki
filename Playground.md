@@ -1,5 +1,11 @@
 [bignerdranch/Deferred#160](https://github.com/bignerdranch/Deferred/issues/160) tracks us shipping a documentation playground alongside the project. For now, though, a manually-updated version lives here.
 
+## 2019/05/03 update
+
+- Swift 5.0 / Deferred 4.0.0
+
+[Download](https://github.com/bignerdranch/Deferred/releases/download/4.0.0/BNRDeferred.playground.zip)
+
 ## 2017/10/31 (:jack_o_lantern:) update
 
 [Download](https://bucket.waldowski.me/BNRDeferred-VFzT4FKy7D)
